@@ -1,0 +1,25 @@
+{
+  "workflow_type": "single_agent",
+  "agents": [
+    {
+      "name": "Website Chat Agent",
+      "agent_id": "698e0db0882300a13d093089",
+      "type": "conversational_assistant",
+      "has_knowledge_base": true,
+      "rag_id": "698e0da29cd132f4b7b4d5e6",
+      "rag_name": "websitecontentkby6uj",
+      "response_schema_file": "response_schemas/website_chat_agent_response.json"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "name": "Website Content KB",
+      "rag_id": "698e0da29cd132f4b7b4d5e6",
+      "rag_name": "websitecontentkby6uj",
+      "description": "Knowledge base containing website content for answering visitor questions about products, services, FAQs, and company information",
+      "linked_agent": "Website Chat Agent"
+    }
+  ],
+  "schedules": [],
+  "created_at": "2026-02-12"
+}

@@ -1,0 +1,22 @@
+{
+  "agent_name": "Website Chat Agent",
+  "agent_id": "698e0db0882300a13d093089",
+  "description": "Friendly conversational assistant that answers visitor questions by searching website content",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "response": "string",
+      "confidence": "string",
+      "sources_found": "boolean"
+    }
+  },
+  "example_response": {
+    "result": {
+      "response": "The conversational response to the visitor's question",
+      "confidence": "Confidence level based on knowledge base match quality",
+      "sources_found": false
+    }
+  }
+}
